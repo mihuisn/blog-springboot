@@ -4,3 +4,7 @@ target/
 *.log
 .DS_Store
 .feisuan/
+target/
+.idea/
+*.log
+.feisuan/
